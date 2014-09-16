@@ -6,4 +6,4 @@ There are currently the following sub-pages:
 
 [My short report on compiling and running vampire under windows and cygwin](https://github.com/easychair/vampire/wiki/Vampire-under-Cygwin)
 
-[Thought on speeding up the linking times](https://github.com/easychair/vampire/wiki/Thoughts-on-speeding-up-the-linking-time)
+[Thoughts on speeding up the linking times](https://github.com/easychair/vampire/wiki/Thoughts-on-speeding-up-the-linking-time)
