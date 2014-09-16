@@ -8,6 +8,7 @@ I only checked gcc-g++, gdb, make packages (from the devel category) to be insta
 
 Note that system's semaphores don't work on cygwin by default. There must be a corresponding server called "cygserver" running in the background. Install cygrunsrv package and run cygserver-config (as administrator), answer "yes" when prompted. If this doesn't solve the problem, go to http://stackoverflow.com/questions/6110011/using-posix-semaphores-under-cygwin-bad-system-call and get even more confused.
 
+Also note that cygwin fails to deliver children's exit code to parent, if the child terminates by exit(0). Whatever the true reason behind it is, a fix we seems to make sense is to call _Exit(0) (or possibly _exit(0)) instead. The problem with exit called in child could be that it calls atexit and unless the child did anything about it, it might be closing parent's resources, because the atexit are shared after fork...
 
 --- Not entirely related note:
 
