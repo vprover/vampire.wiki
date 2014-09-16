@@ -5,3 +5,5 @@ There are currently the following sub-pages:
 [A collection of links to previous vampire's documentation by Krystof](https://github.com/easychair/vampire/wiki/Legacy-documentation-%28probably-already-outdated%29)
 
 [My short report on compiling and running vampire under windows and cygwin](https://github.com/easychair/vampire/wiki/Vampire-under-Cygwin)
+
+[Thought on speeding up the linking times](https://github.com/easychair/vampire/wiki/Thoughts-on-speeding-up-the-linking-time)
