@@ -12,9 +12,7 @@ Princess:
 
 Hiearchical Superposition (impl. Beagle):
 - Bachmair, L., Ganzinger, H., Waldmann, U. (1994), Refutational theorem proving for hierarchic first-order theories. 
-- Baumgartner P., Waldmann U. (2013), Hierarchic Superposition With Weak Abstraction
-[There is a TR: http://domino.mpi-inf.mpg.de/internet/reports.nsf/NumberView/2013-RG1-002]
-(PRINTED Martin)
+- Baumgartner P., Waldmann U. (2013), Hierarchic Superposition With Weak Abstraction [There is a TR: http://domino.mpi-inf.mpg.de/internet/reports.nsf/NumberView/2013-RG1-002] (PRINTED Martin)
 - Baumgartner, P., Waldmann, U. (2013), Hierarchic superposition: Completeness without compactness. 
 (PRINTED Martin)
 
