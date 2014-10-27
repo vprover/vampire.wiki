@@ -1,0 +1,41 @@
+Spass+T:
+- Prevosto V., Waldmann U. (2006), SPASS+T, Sutcliffe G., Schmidt R., Schulz S., Proceedings of the FLoC'06 Workshop on Empirically Successful Computerized Reasoning
+- Zimmer S. (2007), Intelligent Combination of a First Order Theorem Prover and SMT Procedures, MSc thesis, Saarland University (Saarbruecken, Germany). 
+
+Melia:
+- Peter Baumgartner, Alexander Fuchs, Cesare Tinelli (2008), (LIA) - Model Evolution with Linear Integer Arithmetic Constraints. LPAR : 258-273
+- Baumgartner P., Tinelli C. (2011), Model Evolution with Equality Modulo Built-in Theories
+
+Princess:
+- Rümmer P. (2008), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR
+- Rümmer P. (2012), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR
+
+Hiearchical Superposition (impl. Beagle):
+- Bachmair, L., Ganzinger, H., Waldmann, U. (1994), Refutational theorem proving for hierarchic first-order theories. 
+(PRINTED Martin) - Baumgartner P., Waldmann U. (2013), Hierarchic Superposition With Weak Abstraction
+[There is a TR: http://domino.mpi-inf.mpg.de/internet/reports.nsf/NumberView/2013-RG1-002]
+(PRINTED Martin) - Baumgartner, P., Waldmann, U. (2013), Hierarchic superposition: Completeness without compactness. 
+
+- Althaus, E., Kruglov, E.,Weidenbach, C. (2009), Superposition modulo linear arithmetic SUP(LA). 
+- Kruglov, E., Weidenbach, C. (2012), Superposition decides the first-order logic fragment over ground theories. 
+
+Further first order + arithmetic (either are incomplete; do not accept free BG-sorted operators at all?):
+- Korovin, K., Voronkov, A. (2007) Integrating linear arithmetic into superposition calculus. 
+- Ganzinger, H., Korovin, K. (2006) Theory instantiation 
+
+SMT (general):
+- Nieuwenhuis, R. and Oliveras, A. and Tinelli, C. (2006), Solving SAT and SAT Modulo Theories: from an Abstract Davis-Putnam-Logemann-Loveland Procedure to DPLL(T)
+
+SMT (E-matching?):
+- Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. 
+- de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. 
+
+(CVC4)
+- Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT
+
+Some finiteness restriction:
+- in Hiearchical:
+Peter Baumgartner and Joshua Bax and Uwe Waldmann (2014), Finite Quantification in Hierarchic Theorem Proving
+- in SMT (CVC4):
+Andrew Reynolds, Cesare Tinelli, Amit Goel, Sava Krstic (2013), Finite Model Finding in SMT
+Reynolds, A., Tinelli, C., Goel, A., Krsti´c, S., Deters,M., Barrett, C. (2013) Quantifier instantiation techniques for finite model finding in SMT.
