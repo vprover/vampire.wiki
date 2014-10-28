@@ -32,6 +32,11 @@ SMT with `heuristic instantiation' (E-matching?):
 - de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. 
 - Ge, Y., de Moura, L. (2009) Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories. CAV
 
+SMT + FO on top:
+- L. M. de Moura and N. Bjørner. (2008) Engineering DPLL(T) + saturation. (PRINTED Martin)
+- A. Armando, M. P. Bonacina, S. Ranise, and S. Schulz. (2009) New results on rewrite-based satisfiability procedures
+- M. P. Bonacina, C. Lynch, and L. M. de Moura. (2011) On deciding satisfiability by theorem proving with speculative inferences
+
 (CVC4)
 - Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT
 
