@@ -30,6 +30,7 @@ SMT (general):
 SMT (E-matching?):
 - Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. 
 - de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. 
+- Ge, Y., de Moura, L. (2009) Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories. CAV
 
 (CVC4)
 - Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT
