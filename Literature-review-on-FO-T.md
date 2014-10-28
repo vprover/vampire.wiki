@@ -34,8 +34,8 @@ SMT with `heuristic instantiation' (E-matching?):
 
 SMT + FO on top:
 - L. M. de Moura and N. Bjørner. (2008) Engineering DPLL(T) + saturation. (PRINTED Martin)
-- A. Armando, M. P. Bonacina, S. Ranise, and S. Schulz. (2009) New results on rewrite-based satisfiability procedures
-- M. P. Bonacina, C. Lynch, and L. M. de Moura. (2011) On deciding satisfiability by theorem proving with speculative inferences
+- A. Armando, M. P. Bonacina, S. Ranise, and S. Schulz. (2009) New results on rewrite-based satisfiability procedures (maybe rather not)
+- M. P. Bonacina, C. Lynch, and L. M. de Moura. (2011) On deciding satisfiability by theorem proving with speculative inferences (We describe a theorem-proving method that tightly integrates superposition-based inference system and SMT solver)
 
 (CVC4)
 - Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT
