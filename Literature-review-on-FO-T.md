@@ -16,6 +16,7 @@ Hiearchical Superposition (impl. Beagle):
 [There is also a TR](http://domino.mpi-inf.mpg.de/internet/reports.nsf/NumberView/2013-RG1-002) 
 - Baumgartner, P., Waldmann, U. (2013), Hierarchic superposition: Completeness without compactness. 
 (PRINTED Martin)
+ - [There are these slides](http://users.cecs.anu.edu.au/~baumgart/slides/dagstuhl-deduction-2013.pdf)
 
 - Althaus, E., Kruglov, E.,Weidenbach, C. (2009), Superposition modulo linear arithmetic SUP(LA). 
 - Kruglov, E., Weidenbach, C. (2012), Superposition decides the first-order logic fragment over ground theories. 
