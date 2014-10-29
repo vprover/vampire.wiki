@@ -19,6 +19,7 @@ Hiearchical Superposition (impl. Beagle):
 (PRINTED Martin)
 
 - Kruglov, E. (2013) Superposition Modulo Theory; dissertation
+"On the other hand the hierarchic approach cannot be easily extended to deal simultaneously with several different theories outside the free part in a straight forward way as it is the case for SMT based procedures using the Nelson-Oppen method, even if queries are ground. Here further research is needed."
 - Althaus, E., Kruglov, E.,Weidenbach, C. (2009), Superposition modulo linear arithmetic SUP(LA). 
 - Kruglov, E., Weidenbach, C. (2012), Superposition decides the first-order logic fragment over ground theories. 
 
