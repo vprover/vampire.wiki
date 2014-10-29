@@ -3,7 +3,7 @@ Spass+T:
 - Zimmer S. (2007), Intelligent Combination of a First Order Theorem Prover and SMT Procedures, MSc thesis, Saarland University (Saarbruecken, Germany). 
 
 Melia:
-- Peter Baumgartner, Alexander Fuchs, Cesare Tinelli (2008), ME(LIA) - Model Evolution with Linear Integer Arithmetic Constraints. LPAR : 258-273
+- Peter Baumgartner, Alexander Fuchs, Cesare Tinelli (2008), ME(LIA) - Model Evolution with Linear Integer Arithmetic Constraints. LPAR : 258-273 (PRINTED Giles)
 - Baumgartner P., Tinelli C. (2011), Model Evolution with Equality Modulo Built-in Theories (PRINTED Giles)
 
 Princess:
