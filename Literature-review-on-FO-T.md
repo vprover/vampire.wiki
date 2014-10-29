@@ -11,7 +11,7 @@ Princess:
 - Rümmer P. (2012), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR
 
 Hiearchical Superposition (impl. Beagle):
-- Bachmair, L., Ganzinger, H., Waldmann, U. (1994), Refutational theorem proving for hierarchic first-order theories. 
+- Bachmair, L., Ganzinger, H., Waldmann, U. (1994), Refutational theorem proving for hierarchic first-order theories. (PRINTED Martin)
 - Baumgartner P., Waldmann U. (2013), Hierarchic Superposition With Weak Abstraction (PRINTED Martin)
 [There is also a TR](http://domino.mpi-inf.mpg.de/internet/reports.nsf/NumberView/2013-RG1-002) 
  - [There are these slides](http://users.cecs.anu.edu.au/~baumgart/slides/dagstuhl-deduction-2013.pdf)
