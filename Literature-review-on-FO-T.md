@@ -22,6 +22,12 @@ Hiearchical Superposition (impl. Beagle):
 - Althaus, E., Kruglov, E.,Weidenbach, C. (2009), Superposition modulo linear arithmetic SUP(LA). 
 - Kruglov, E., Weidenbach, C. (2012), Superposition decides the first-order logic fragment over ground theories. 
 
+Hierarchic Reasoning in Local Theory Extensions
+- Viorica Sofronie-Stokkermans.(2005) Hierarchic reasoning in local theory extensions.
+- Carsten Ihlemann, Swen Jacobs, and Viorica Sofronie-Stokkermans. (2008) On local reasoning in verification.
+- Carsten Ihlemann and Viorica Sofronie-Stokkermans. (2010) On hierarchical reasoning in combinations of theories.
+
+
 Further first order + arithmetic (either are incomplete; do not accept free BG-sorted operators at all?):
 - Korovin, K., Voronkov, A. (2007) Integrating linear arithmetic into superposition calculus. 
 - Ganzinger, H., Korovin, K. (2006) Theory instantiation 
@@ -30,6 +36,9 @@ SMT (general):
 - Nieuwenhuis, R. and Oliveras, A. and Tinelli, C. (2006), Solving SAT and SAT Modulo Theories: from an Abstract Davis-Putnam-Logemann-Loveland Procedure to DPLL(T)
 - Roberto Sebastiani. (2007) Lazy satisability modulo theories.
 - Clark Barrett, Roberto Sebastiani, Sanjit A. Seshia, and Cesare Tinelli. (2009) Satisfiability modulo theories. In Handbook of SAT.
+
+different equality sharing methods in SMT
+- Leonardo Mendonça de Moura and Nikolaj Bjørner. (2008) Model-based theory combination.
 
 SMT with `heuristic instantiation' (E-matching?):
 - Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. 
