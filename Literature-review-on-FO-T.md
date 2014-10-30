@@ -1,3 +1,6 @@
+Ancient:
+- Stickel M.E. (1985) Automated deduction by theory resolution.
+
 Spass+T:
 - Prevosto V., Waldmann U. (2006), SPASS+T, Sutcliffe G., Schmidt R., Schulz S., Proceedings of the FLoC'06 Workshop on Empirically Successful Computerized Reasoning
 - Zimmer S. (2007), Intelligent Combination of a First Order Theorem Prover and SMT Procedures, MSc thesis, Saarland University (Saarbruecken, Germany). 
