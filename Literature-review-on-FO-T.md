@@ -7,8 +7,8 @@ Melia:
 - Baumgartner P., Tinelli C. (2011), Model Evolution with Equality Modulo Built-in Theories (PRINTED Giles)
 
 Princess:
-- Rümmer P. (2008), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR
-- Rümmer P. (2012), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR
+- Rümmer P. (2008), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR (PRINTED Martin)
+- Rümmer P. (2012), E-Matching with Free Variables, LPAR (PRINTED Martin)
 
 Hiearchical Superposition (impl. Beagle):
 - Bachmair, L., Ganzinger, H., Waldmann, U. (1994), Refutational theorem proving for hierarchic first-order theories. (PRINTED Martin)
