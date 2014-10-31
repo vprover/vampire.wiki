@@ -46,9 +46,11 @@ different equality sharing methods in SMT
 - Leonardo Mendonça de Moura and Nikolaj Bjørner. (2008) Model-based theory combination.
 
 SMT with `heuristic instantiation' (E-matching?):
-- Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. 
-- de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. 
-- Ge, Y., de Moura, L. (2009) Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories. CAV
+- DAVID DETLEFS, GREG NELSON, AND JAMES B. SAXE (2005) Simplify: A Theorem Prover for Program Checking
+
+- Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. (PRINTED Martin)
+- de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. (PRINTED Martin)
+- Ge, Y., de Moura, L. (2009) Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories. CAV (PRINTED Martin)
 
 SMT + FO on top:
 - L. M. de Moura and N. Bjørner. (2008) Engineering DPLL(T) + saturation. (PRINTED Martin)
