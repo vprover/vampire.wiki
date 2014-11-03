@@ -47,10 +47,12 @@ different equality sharing methods in SMT
 
 SMT with `heuristic instantiation' (E-matching?):
 - DAVID DETLEFS, GREG NELSON, AND JAMES B. SAXE (2005) Simplify: A Theorem Prover for Program Checking
+- Michał Moskal, et al. (2006) Fast Quantifier Reasoning With Lazy Proof Explication (TR)
 
 - Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. (PRINTED Martin)
 - de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. (PRINTED Martin)
 - Ge, Y., de Moura, L. (2009) Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories. CAV (PRINTED Martin)
+
 
 SMT + FO on top:
 - L. M. de Moura and N. Bjørner. (2008) Engineering DPLL(T) + saturation. (PRINTED Martin)
