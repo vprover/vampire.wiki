@@ -34,8 +34,8 @@ Hierarchic Reasoning in Local Theory Extensions
 
 
 Further first order + arithmetic (either are incomplete; do not accept free BG-sorted operators at all?):
-- Korovin, K., Voronkov, A. (2007) Integrating linear arithmetic into superposition calculus. 
-- Ganzinger, H., Korovin, K. (2006) Theory instantiation 
+- Korovin, K., Voronkov, A. (2007) Integrating linear arithmetic into superposition calculus. (PRINTED Giles)
+- Ganzinger, H., Korovin, K. (2006) Theory instantiation (DOWNLOADED Giles)
 
 SMT (general):
 - Nieuwenhuis, R. and Oliveras, A. and Tinelli, C. (2006), Solving SAT and SAT Modulo Theories: from an Abstract Davis-Putnam-Logemann-Loveland Procedure to DPLL(T)
