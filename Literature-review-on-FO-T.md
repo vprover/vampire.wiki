@@ -8,6 +8,8 @@ Spass+T:
 Melia:
 - Peter Baumgartner, Alexander Fuchs, Cesare Tinelli (2008), ME(LIA) - Model Evolution with Linear Integer Arithmetic Constraints. LPAR : 258-273 (PRINTED Giles)
 - Baumgartner P., Tinelli C. (2011), Model Evolution with Equality Modulo Built-in Theories (PRINTED Giles)
+ - Peter Baumgartner and Uwe Waldmann (2011), A Combined Superposition and Model Evolution Calculus 
+  - [slides from previous paper](http://users.rsise.anu.edu.au/baumgart/public_html/slides/MESUP-CADE-22.pdf)
 
 Princess:
 - Rümmer P. (2008), A Constraint Sequent Calculus for First-Order Logic with Linear Integer Arithmetic, LPAR (PRINTED Martin)
