@@ -2,7 +2,7 @@ Ancient:
 - Stickel M.E. (1985) Automated deduction by theory resolution. (Martin SKIMMED)
 
 Spass+T:
-- Prevosto V., Waldmann U. (2006), SPASS+T, Sutcliffe G., Schmidt R., Schulz S., Proceedings of the FLoC'06 Workshop on Empirically Successful Computerized Reasoning
+- Prevosto V., Waldmann U. (2006), SPASS+T, Sutcliffe G., Schmidt R., Schulz S., Proceedings of the FLoC'06 Workshop on Empirically Successful Computerized Reasoning (PRINTED Martin)
 - Zimmer S. (2007), Intelligent Combination of a First Order Theorem Prover and SMT Procedures, MSc thesis, Saarland University (Saarbruecken, Germany). 
 
 Melia:
@@ -40,10 +40,10 @@ Further first order + arithmetic (either are incomplete; do not accept free BG-s
 SMT (general):
 - Nieuwenhuis, R. and Oliveras, A. and Tinelli, C. (2006), Solving SAT and SAT Modulo Theories: from an Abstract Davis-Putnam-Logemann-Loveland Procedure to DPLL(T)
 - Roberto Sebastiani. (2007) Lazy satisability modulo theories.
-- Clark Barrett, Roberto Sebastiani, Sanjit A. Seshia, and Cesare Tinelli. (2009) Satisfiability modulo theories. In Handbook of SAT.
+- Clark Barrett, Roberto Sebastiani, Sanjit A. Seshia, and Cesare Tinelli. (2009) Satisfiability modulo theories. In Handbook of SAT. (read Martin)
 
 different equality sharing methods in SMT
-- Leonardo Mendonça de Moura and Nikolaj Bjørner. (2008) Model-based theory combination.
+- Leonardo Mendonça de Moura and Nikolaj Bjørner. (2008) Model-based theory combination. (PRINTED Martin)
 
 SMT with `heuristic instantiation' (E-matching?):
 - DAVID DETLEFS, GREG NELSON, AND JAMES B. SAXE (2005) Simplify: A Theorem Prover for Program Checking
@@ -59,7 +59,7 @@ SMT + FO on top:
 - A. Armando, M. P. Bonacina, S. Ranise, and S. Schulz. (2009) New results on rewrite-based satisfiability procedures (maybe rather not)
 
 - M. P. Bonacina, C. Lynch, and L. M. de Moura. (2009) On deciding satisfiability by DPLL(\Gamma+T) and unsound theorem proving.
-- M. P. Bonacina, C. Lynch, and L. M. de Moura. (2011) On deciding satisfiability by theorem proving with speculative inferences (We describe a theorem-proving method that tightly integrates superposition-based inference system and SMT solver)
+- M. P. Bonacina, C. Lynch, and L. M. de Moura. (2011) On deciding satisfiability by theorem proving with speculative inferences (We describe a theorem-proving method that tightly integrates superposition-based inference system and SMT solver) (PRINTED Martin)
 
 (CVC4)
 - Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT
