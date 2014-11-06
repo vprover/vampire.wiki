@@ -64,7 +64,7 @@ SMT + FO on top:
 - M. P. Bonacina, C. Lynch, and L. M. de Moura. (2011) On deciding satisfiability by theorem proving with speculative inferences (We describe a theorem-proving method that tightly integrates superposition-based inference system and SMT solver) (PRINTED Martin)
 
 (CVC4)
-- Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT
+- Andrew Reynolds, Cesare Tinelli, Leonardo de Moura (2014), Finding Conflicting Instances of Formulas in SMT (PRINTED Martin)
 
 Some finiteness restriction:
 - in Hiearchical:
