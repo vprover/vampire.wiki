@@ -54,6 +54,7 @@ SMT with `heuristic instantiation' (E-matching?):
 - Ge, Y., Barrett, C.W., Tinelli, C. (2007), Solving quantified verification conditions using satisfiability modulo theories. _CADE_ (PRINTED Martin) -- there is also a journal version from 2009
 - de Moura, L., Bjørner, N.S. (2007) Efficient E-matching for SMT solvers. _CADE_ (PRINTED Martin)
 - Ge, Y., de Moura, L. (2009) Complete Instantiation for Quantified Formulas in Satisfiabiliby Modulo Theories. _CAV_ (PRINTED Martin)
+- (the above is inspired by) Aaron R. Bradley, Zohar Manna, and Henny B. Sipma (2006) What’s Decidable About Arrays? _VMCAI_
 
 
 SMT + FO on top:
