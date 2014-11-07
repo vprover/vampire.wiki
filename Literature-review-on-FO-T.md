@@ -73,3 +73,6 @@ Peter Baumgartner and Joshua Bax and Uwe Waldmann (2014), Finite Quantification 
 - in SMT (CVC4):
 Andrew Reynolds, Cesare Tinelli, Amit Goel, Sava Krstic (2013), Finite Model Finding in SMT, _CAV_
 Reynolds, A., Tinelli, C., Goel, A., Krsti´c, S., Deters,M., Barrett, C. (2013) Quantifier instantiation techniques for finite model finding in SMT. _CADE_
+
+Congruence closure:
+- Robert Nieuwenhuis , Albert Oliveras (2006) Fast Congruence Closure and Extensions, _Inf. Comput._
