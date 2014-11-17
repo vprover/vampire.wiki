@@ -75,4 +75,10 @@ Andrew Reynolds, Cesare Tinelli, Amit Goel, Sava Krstic (2013), Finite Model Fin
 Reynolds, A., Tinelli, C., Goel, A., Krsti´c, S., Deters,M., Barrett, C. (2013) Quantifier instantiation techniques for finite model finding in SMT. _CADE_
 
 Congruence closure:
-- Robert Nieuwenhuis , Albert Oliveras (2006) Fast Congruence Closure and Extensions, _Inf. Comput._
+- Greg Nelson, Derek C. Oppen (1980) Fast Decision Procedures Based on Congruence Closure. _J. ACM_ (PRINTED Martin)
+- Jean H. Gallier, Paliath Narendran, David A. Plaisted, Stan Raatz, Wayne Snyder (1993) An Algorithm for Finding Canonical Sets of Ground Rewrite Rules in Polynomial Time. _J. ACM_ (PRINTED Martin)
+- Wayne Snyder (1993) A Fast Algorithm for Generating Reduced Ground Rewriting Systems from a Set of Ground Equations. _J. Symb. Comput._ (PRINTED Martin)
+- Deepak Kapur (1997) Shostak's Congruence Closure as Completion. _RTA_ (PRINTED Giles)
+- Robert Nieuwenhuis , Albert Oliveras (2006) Fast Congruence Closure and Extensions, _Inf. Comput._ (PRINTED Martin)
+
+
