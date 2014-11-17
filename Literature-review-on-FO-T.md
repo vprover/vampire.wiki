@@ -80,5 +80,5 @@ Congruence closure:
 - Wayne Snyder (1993) A Fast Algorithm for Generating Reduced Ground Rewriting Systems from a Set of Ground Equations. _J. Symb. Comput._ (PRINTED Martin)
 - Deepak Kapur (1997) Shostak's Congruence Closure as Completion. _RTA_ (PRINTED Giles)
 - Robert Nieuwenhuis , Albert Oliveras (2006) Fast Congruence Closure and Extensions, _Inf. Comput._ (PRINTED Martin)
-
-
+- Natarajan Shankar , Harald Rueß (2002) Combining Shostak Theories (PRINTED Giles)
+- Robert Nieuwenhuis , Albert Oliveras (2005) Proof-Producing Congruence Closure
