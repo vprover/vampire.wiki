@@ -90,6 +90,7 @@ C++11
 	
 	- http://en.wikipedia.org/wiki/C%2B%2B11
 	- explicit overrides
+	- move semantics?
 	- lambdas for "functional style programming" (see also Meta)
 
 Platforms
