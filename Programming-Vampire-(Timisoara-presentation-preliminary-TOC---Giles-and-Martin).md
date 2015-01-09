@@ -1,3 +1,4 @@
+
 Code overview
 --------------------
 - directory structure
@@ -37,9 +38,6 @@ Code overview
 	
 	SmartPointers
 
-Common programming idioms
-	- static tempstruct (careful with recursion! not threadsafe -- but so far, we are single-threaded)
-
 - SAT
 
 - Shell::Options
@@ -53,6 +51,10 @@ Common programming idioms
 - Proofs
 
 -------------------
+
+Common programming idioms
+	- static tempstruct (careful with recursion! not threadsafe -- but so far, we are single-threaded)
+	- 
 
 Workflow
 	- debugging
@@ -125,6 +127,7 @@ Comments
 Namespaces & Headers
 	- Forwards.hpp
 	- using directive ("using namespace ..."  / using declaration "using Lib::Stack" / full qualification in headers?
+
 
 
 
