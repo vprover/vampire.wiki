@@ -34,6 +34,7 @@ Code overview
 	- Output
 	- BFNT
 	- Statistics
+	- UIHelper
 
 - Debug
 	- Assertions -- see below
@@ -53,6 +54,8 @@ Code overview
 	
 	SmartPointers
 
+	Environment
+
 - Kernel 
 	- Terms
 	- Literals are terms
@@ -65,17 +68,39 @@ Code overview
 - Saturation
 	- SaturationAlgorithm
 	- Discount, Otter, LRS
+	- Clause containers
+	- Splitter (big section on how AVATAR works)
 
-- InstGen
+- InstGen, see also Kernel/Grounder and Indexing/GroundingIndex
 
 - Tabulation
 
 - SAT
+	- Current organisation briefly
+	- New idea of organisation
+	- Omit details
+
 - Indexing
+	- IndexManger
+	- Kinds of index in use
+	- Term vs Literal index
+	- SubstitutionTree vs CodeTree
+	- Usage i.e. TermQueryResultIterator
 
 - Inferences
+	- InferenceEngine - Forward, Backward, Immediate
+	- Forward: 
+	- Backward: 
+	- Immediate: 
 
 - Proofs
+	- Clause.inference
+	- Kernel/InferenceStore
+	- Shell/UIHelper
+
+- CASC, brief overview of CASCMode
+
+- UnitTests
 
 -------------------
 
@@ -154,7 +179,6 @@ Comments
 Namespaces & Headers
 	- Forwards.hpp
 	- using directive ("using namespace ..."  / using declaration "using Lib::Stack" / full qualification in headers?
-
 
 
 
