@@ -8,17 +8,32 @@ Code overview
 	- directories = namespaces 
 		- don't overuse
 		- don't embed
-	- Api, CASC, Debug, DP, Indexing, Inferences, InstGen, Kernel, Lib, ...
+	- Core: Shell, Lib, Kernel
+	- Main mode: Saturation, InstGen, Tabulation
+	- Functionality: Indexing, Inferences, SAT, DP, CASC
+	- Helpers: Test, UnitTests, 
+	- Other: API, Program, Parse, (Solving, Translator), VUtils
 
 - Makefile
-	- "make vampire_dbg", "make vampire_rel", "make vampire" (taking the current version of XFLAGS) - not anymore?
-	- each flag-combo has its own subdir for *.o files
+	- targets: vampire_dbg, vampire_rel, vampire, vampire_dbg_static...
+	- each flag and branch combination has its own subdir for *.o files
 	- automatically generated version.hpp (uses git to "decorate" version by comming hash / branch name?)
 	- main supplied macros: VDEBUG, CHECK_LEAKS, USE_SYSTEM_ALLOCATION
 
 - vampire.cpp
 	- main entry point
+	- parses options
 	- there are several "modes"
+
+- Shell::Options
+	- How to get the value of an option
+	- How to add a new option
+
+- Shell, other
+	- Preprocessing
+	- Output
+	- BFNT
+	- Statistics
 
 - Debug
 	- Assertions -- see below
@@ -38,15 +53,27 @@ Code overview
 	
 	SmartPointers
 
+- Kernel 
+	- Terms
+	- Literals are terms
+	- Term sharing
+	- Units are clauses or formulas
+	- Sorts, Theory
+	- Ordering, Selection, Grounding, Substitution
+	- MainLoop
+
+- Saturation
+	- SaturationAlgorithm
+	- Discount, Otter, LRS
+
+- InstGen
+
+- Tabulation
+
 - SAT
-
-- Shell::Options
-
-- ...
-
-- Kernel - terms (shared), clauses (units)
-
 - Indexing
+
+- Inferences
 
 - Proofs
 
