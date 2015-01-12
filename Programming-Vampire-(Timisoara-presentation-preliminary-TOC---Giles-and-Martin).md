@@ -56,6 +56,8 @@ Code overview
 
 	Environment
 
+	TimeCounter and Timer
+
 - Kernel 
 	- Terms
 	- Literals are terms
