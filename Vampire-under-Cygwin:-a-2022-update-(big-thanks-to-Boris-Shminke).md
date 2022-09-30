@@ -7,6 +7,6 @@ semaphores)
 more details see
 https://www.cygwin.com/cygwin-ug-net/using-cygserver.html)
 * then run Cygwin normally for the following steps
-** build Z3
-** build Vampire with Z3
-** run Vampire with --mode casc
+* build Z3
+* build Vampire with Z3
+* run Vampire with --mode casc
