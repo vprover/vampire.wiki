@@ -15,3 +15,17 @@ Also note that cygwin fails to deliver children's exit code to parent, if the ch
 --- Not entirely related note:
 
 For Xwin, cygwins version of X11 server for windows, look for the xinit package and accept all the depending ones. Or read the more detailed (http://x.cygwin.com/docs/ug/setup.html). To prepare a Xwin startup shortcut, follow the advice here http://www.trueblade.com/knowledge/automatically-starting-a-cygwin-x-server
+
+# 2022 update (big thanks to Boris Shminke)
+Here is the more or less complete list of steps
+to build and run Vampire in a CASC mode on Cygwin:
+* installed Cygwin packages: gcc-core, gcc-g++, make, cmake, python3
+(needed only for Z3), cygrunsrv (needed only run Vampire with
+semaphores)
+* run Cygwin as administrator and run /usr/bin/cygserver-config (for
+more details see
+https://www.cygwin.com/cygwin-ug-net/using-cygserver.html)
+* then run Cygwin normally for the following steps
+* build Z3
+* build Vampire with Z3
+* run Vampire with --mode casc
