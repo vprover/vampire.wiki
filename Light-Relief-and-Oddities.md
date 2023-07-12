@@ -1,0 +1,7 @@
+For when it all gets too much.
+
+- [`PANIC!!`](https://github.com/vprover/vampire/blob/c255c29c14076143f7936da46266c8494259c9a0/Shell/Skolem.cpp#L376)
+- [`_xmass`](https://github.com/vprover/vampire/blob/4db16bacc1f2a2f1561d5f5f20aaa874eac95641/FMB/FiniteModelBuilder.hpp#L178)
+- [`#error BLIN`](https://github.com/vprover/vampire/blob/4db16bacc1f2a2f1561d5f5f20aaa874eac95641/Debug/Tracer.hpp#L167)
+- [`TermTransformerTransformTransformedFormulaTransformer`](https://github.com/vprover/vampire/blob/bbb0510a9fdd504fe2a4a6edbfbdaee17b711772/Kernel/FormulaTransformer.hpp#L85)
+- any more?
