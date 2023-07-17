@@ -1,4 +1,4 @@
-Where Vampires sleep. ;-) Thanks for Bernhard Gleiss for the name.
+Where Vampires sleep. ;-) Thanks to Bernhard Gleiss for the name.
 
 More seriously, not all branches make it into Vampire for one reason or another, but they may still be of interest. They include:
 - `theory_of_bitvectors` - initial support for SMT-LIB bitvectors, may be revived one day
