@@ -4,4 +4,5 @@ For when it all gets too much.
 - [`_xmass`](https://github.com/vprover/vampire/blob/4db16bacc1f2a2f1561d5f5f20aaa874eac95641/FMB/FiniteModelBuilder.hpp#L178)
 - [`#error BLIN`](https://github.com/vprover/vampire/blob/4db16bacc1f2a2f1561d5f5f20aaa874eac95641/Debug/Tracer.hpp#L167)
 - [`TermTransformerTransformTransformedFormulaTransformer`](https://github.com/vprover/vampire/blob/bbb0510a9fdd504fe2a4a6edbfbdaee17b711772/Kernel/FormulaTransformer.hpp#L85)
+- [How many? 10.](https://github.com/vprover/vampire/blob/master/Shell/Profile.hpp#L35)
 - any more?
