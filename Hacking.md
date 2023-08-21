@@ -1,3 +1,5 @@
+TODO: This is a monster file that used to be `HACKING.md` in the main repository. It's been moved here to allow everyone to contribute without doing the pull-request dance, but it could use splitting up into multiple pages.
+
 # Hacking Vampire
 Welcome, new (or "experienced"!) Vampire developer.
 We've compiled some information below to help you on your way.
@@ -5,7 +7,7 @@ We've compiled some information below to help you on your way.
 ## Team
 The [team page](https://vprover.github.io/team.html) is kept somewhat up-to-date.
 You should add yourself by following the instructions in the [website repository](https://github.com/vprover/vprover.github.io)!
-Team discussion currently happens on [Slack](https://vampireglobal.slack.com) - hang out there and ask questions.
+Team discussion currently happens on [Zulip](https://vprover.zulipchat.com) - hang out there and ask questions.
 
 ## Reading Vampire
 Vampire is not always easy to read, especially with acronyms like `FMB`, `LTB`, `CASC` scattered about as well as the usual theorem-proving nonsense words like "superposition".
@@ -31,8 +33,6 @@ In a pinch, `git grep PAT` works OK too.
   No donkeys here.
 * Heavy use of "iterator" classes which can do slightly odd things. These are in the process of being re-organised somewhat by Joe.
 * Some amount of unused/dead code. If it looks like nonsense, doesn't compile, or isn't reachable, it might well just not be used any more. Pull requests appreciated.
-* A (possibly slightly outdated) explanation for the message [Attempted to use global new operator, thus bypassing Allocator!](https://github.com/vprover/vampire/wiki/Attempted-to-use-global-new-operator,-thus-bypassing-Allocator!)
-* for historians: [Yes, we had (and still have) a wiki on our github page](https://github.com/vprover/vampire/wiki) - maybe miscellaneous things can go here, I don't think it's completely historic just yet! - Michael
 * Vampire assumes that it runs in a single-threaded (but not necessarily single-process) context. Some constructs take advantage of this. In particular we disable C++11 thread-safe statics.
 * TODO more tips
 
