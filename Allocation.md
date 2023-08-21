@@ -1,4 +1,14 @@
+Vampire has an atypical heap allocation profile, allocating large numbers of small objects which live either indefinitely or for a very short time. The size of (de)allocations is almost always available externally to the memory allocator. All allocations are single-threaded, but must be signal-safe.
+
+System allocators do not typically handle this case well. Vampire therefore partially handles its own memory allocation in `Lib::Allocator`, wrapping the underlying system allocator with a simple small-object allocator.
+
+Vampire developers should not have to interact with Vampire's allocator unless they suspect it would improve performance. However, historically this was not the case and all allocations had to be routed via Vampire's allocator. The following information no longer applies, but is preserved for historical interest.
+
+---
+
 Hi all,
+
+`Attempt to use global operator new, thus bypassing Allocator!`
 
 since my recent pull request has been merged into master you may possibly encounter the above error message (in fact, it's a string associated with an asserted violation) or similar when running your version of vampire.
 
