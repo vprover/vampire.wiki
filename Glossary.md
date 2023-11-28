@@ -1,15 +1,16 @@
 Vampire contains lots of impenetrable vocabulary, acronyms, and references to other software. Hopefully talking to the team can help you, but please add to the following when you figure something out.
 
 # Acronyms
-* ATP is **A**utomatic **T**heorem **P**roving - what we endeavour to do!
+* ATP is **A**utomatic **T**heorem **P**roving - what we endeavour to do! Note some discussion around whether this is Automated or Automatic!
 * AVATAR is a method for splitting the search space into more manageable chunks, co-ordinated by a SAT solver. See *AVATAR: The architecture for first-order theorem provers*. Not actually an acronym (?).
 * CADE is the [**C**onference on **A**utomated **De**duction](https://cadeinc.org/).
 * CASC is the [**C**ADE **A**TP **S**ystem **C**ompetition](https://tptp.org/CASC/). It runs every year at CADE, pitting theorem provers against each other in friendly competition using problems from TPTP.
 * CNF is [**C**onjuctive **N**ormal **F**orm](https://en.wikipedia.org/wiki/Conjunctive_normal_form). May also refer to the corresponding TPTP sub-language, which is (almost) a subset of FOF.
 * FMB is **F**inite **M**odel **B**uilding, a method for finding finite counter-examples to a conjecture.
 * FOF is the **F**irst-**O**rder **F**ormulas sub-language of TPTP. There are only two atomic types in FOF: Booleans (`$o`) and individuals (`$i`).
-* LRS is the **L**imited **R**esource **S**trategy, a way of organising search under limited time and/or memory. See *Limited resource strategy in resolution theorem proving*. LRS is the default in Vampire, but "Otter" and "DISCOUNT" are alternatives. NB: LRS can produce non-determinism and incompleteness as it discards clauses in response to pressure.
+* LRS is the **L**imited **R**esource **S**trategy, a way of organising search under limited time and/or memory (discarding clauses that may not be useful given the remaining resources). See *Limited resource strategy in resolution theorem proving*. LRS is the default saturation algorithm in Vampire, but "Otter" and "DISCOUNT" are alternatives. NB: LRS can produce non-determinism and incompleteness as it discards clauses in response to pressure.
 * LTB is **L**arge **T**heory **B**atch, a sometime-division of CASC in which a *large* number of problems with a common set of axioms (*theory*) are attempted with a time limit for the whole *batch*, rather than a time limit per-problem as usual.
+* SMT-COMP is the [Satisfiability Modulo Theories Competition](https://smt-comp.github.io/): similar to CASC, but for SMT solvers.
 * SMT-LIB is the [Satisfiability Modulo Theories Library](https://smtlib.cs.uiowa.edu/): similar to TPTP, but for SMT. There is some overlap and Vampire can read the SMT-LIB format.
 * TFA is based on TFF and introduces arithmetic.
 * TFF is the typed first-order language of TPTP. TFF0 allows user-declared monomorphic types, and TFF1 extends TFF0 to polymorphism.
