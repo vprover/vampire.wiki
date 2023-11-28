@@ -19,11 +19,11 @@ Vampire contains lots of impenetrable vocabulary, acronyms, and references to ot
 
 
 # Vocabulary
-* Polymorphism refers to the ability to quantify over types. This allows systems to reason about e.g. lists of any type, without having to specify particular lists like "a list of integers". There are many types of polymorphism: Vampire implements *rank-1* polymorphism, which corresponds to the TFF1 language.
+* Polymorphism refers to the ability to quantify over types. This allows systems to reason about e.g. lists of any type, without having to specify particular lists like "a list of integers". There are many flavours of polymorphism: Vampire implements *rank-1* polymorphism, which corresponds to the TFF1 language.
 * Monomorphism is the absence of polymorphism. The TFF0 language is monomorphic.
 * Term indexing is the problem of *querying* a large set of terms (the "database") for terms that unify, instantiate, generalise, or rename variables of a query term.
 * Strategies are a combination of Vampire options. Sometimes written in an idiosyncratic format, e.g. `ott+10_3_av=off:bd=preordered:drc=off:fde=none:nwc=5.0:sims=off:sp=reverse_arity:to=lpo:tgt=ground_0`. The first letters are the saturation algorithm (`ott` for "Otter"), then a literal selection mode (`10`), then an age/weight ratio (3:1), then a series of colon-separated `key=value` options, and finally the time limit in deciseconds (!).
-* Portfolio modes run a series of strategies in the hope that one of them will solve the problem. In practice, running several strategies in the time available solves more problems than one long run.
+* Portfolio modes run a series of strategies (a "strategy schedule") in the hope that one of them will solve the problem. In practice, running several strategies in the time available solves more problems than one long run.
 
 # Other Software
 * [MiniSat](http://minisat.se/) is Vampire's current Boolean satisfiability (SAT) solver. We use it for various reasoning sub-tasks in Vampire.
