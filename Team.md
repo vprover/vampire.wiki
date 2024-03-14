@@ -15,6 +15,8 @@ Please feel free to add or edit yourself here.
 
 # Past
 
+- Alexandre Riazanov wrote the second incarnation of Vampire together with Andrei, starting 1998 - see [History](History).
+- [Kryštof Hoder](http://www.cs.man.ac.uk/~hoderk/) wrote the third incarnation of Vampire together with Andrei, starting 2008 - see [History](History).
 - [Evgenii Kotelnikov](https://ekotelnikov.com/) joined the Vampire team in 2013. He completed his PhD studies at Chalmers in 2018, supervised by Laura and Andrei.
 - [Simon Robillard](https://simon-robillard.net/) completed his PhD at Chalmers and was a member of the Vampire team between 2014 and 2020. He worked under the supervision of Laura.
 - [Martin Riener](https://www.logic.at/staff/riener/) was a Post-Doc between 2018 and 2020. He worked on theory instantiation for Vampire.
