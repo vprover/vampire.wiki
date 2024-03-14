@@ -2,10 +2,8 @@ This is the Vampire wiki - welcome! Developers should be able to "just edit" thi
 
 Information or documentation that is in some sense "global" should go here. If it's more localised to a particular part of the code, it should probably be a comment. Some of this moved here recently. Cleanup is very welcome.
 
-# Team
-The [team page](https://vprover.github.io/team.html) is kept somewhat up-to-date.
-You should add yourself by following the instructions in the [website repository](https://github.com/vprover/vprover.github.io)!
-Team discussion currently happens on [Zulip](https://vprover.zulipchat.com) - hang out there and ask questions.
+The [team](https://github.com/vprover/vampire/wiki/Team) is kept somewhat up-to-date - please add your own details!
+Discussion currently happens on [Zulip](https://vprover.zulipchat.com) - hang out there and ask questions.
 
 ---
 
