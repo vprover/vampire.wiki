@@ -21,3 +21,21 @@ From 2014, the current [team](Team) took over the active development of Vampire.
 
 ![Alexandre Riazanov](riazanov.jpg)
 ![Kryštof Hoder](hoder.jpg)
+> Riazanov, Hoder
+
+---
+
+Since then, it has been a tale of two cities, Manchester and Vienna, but perhaps also the best and worst of times for Vampire. New heights of reasoning performance, capabilities and applications have been reached, including
+- improvements to the core superposition calculus
+- a finite model builder
+- higher-order reasoning
+- inductive reasoning
+- reasoning with theories
+- question answering
+- program synthesis
+- many applications of SAT and SMT solving
+- a slow ingress of machine learning
+- ever more aggressive use of portfolio modes
+all while maintaining Vampire's dominance in CASC.
+
+However, a significant amount of technical debt built up, which hampered Vampire's progress. Happily, modernisation efforts are paying off and this Vampire is accelerating into the future...
