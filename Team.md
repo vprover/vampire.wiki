@@ -1,3 +1,5 @@
+Please feel free to add or edit yourself here.
+
 # Current
 
 - [Andrei Voronkov](http://www.voronkov.com/) is the original developer of Vampire, beginning work in 1990 (see [History](History)). He was awarded the [Herbrand Award](http://www.cadeinc.org/Herbrand-Award) in 2015 for numerous theoretical and practical contributions to automated deduction, and the development of the award-winning Vampire theorem prover. He is also founder of the [EasyChair](http://easychair.org/) conference management system and [LPAR conference series](https://en.wikipedia.org/wiki/Logic_for_Programming,_Artificial_Intelligence_and_Reasoning).
