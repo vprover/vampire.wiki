@@ -36,6 +36,7 @@ Since then, it has been a tale of two cities, Manchester and Vienna, but perhaps
 - many applications of SAT and SMT solving
 - a slow ingress of machine learning
 - ever more aggressive use of portfolio modes
+
 all while maintaining Vampire's dominance in CASC.
 
 However, a significant amount of technical debt built up, which hampered Vampire's progress. Happily, modernisation efforts are paying off and this Vampire is accelerating into the future...
