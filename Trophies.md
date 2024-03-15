@@ -4,7 +4,7 @@
 
 # CASC
 
-Vampire has won at least one division of the world cup in theorem proving, [CASC](tptp.org/CASC), since 1999. All together Vampire won 45 titles: more than any other prover. We take part in the following divisions of the competition:
+Vampire has won at least one division of the world cup in theorem proving, [CASC](tptp.org/CASC), since 1999. All together Vampire won 64 titles: more than any other prover. We take part in the following divisions of the competition:
 
 1. FOF: first-order theorems. This division was ranked second in importance after the MIX division before 2007 and is now recognised as the main competition division.
 1. CNF: first-order problems in conjunctive normal form. This division was called MIX and recognised as the main competition division before 2007.
@@ -45,3 +45,7 @@ Here is a table of our achievements:
 |2021|W  |-  |W  |-  |   |W  |-  |-  |   |   |
 |2022|W  |-  |W  |-  |   |W  |-  |   |   |   |
 |2023|W  |-  |-  |-  |   |W  |W  |W  |   |W  |
+
+# SMT-COMP
+
+Since 2016 we have also entered [SMT-COMP](https://smt-comp.github.io/) with some success.
