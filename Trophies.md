@@ -46,6 +46,7 @@ Here is a table of our achievements:
 |2022|W  |-  |W  |-  |   |W  |-  |   |   |   |
 |2023|W  |-  |-  |-  |   |W  |W  |W  |   |W  |
 
+(`-` indicates the division did not run that year, `W` that Vampire won the division)
 # SMT-COMP
 
 Since 2016 we have also entered [SMT-COMP](https://smt-comp.github.io/) with some success.
