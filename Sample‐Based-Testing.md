@@ -1,4 +1,4 @@
-Thanks to the hard work of Martin Suda, we tools for randomly testing Vampire over its many options and thereby finding crashes.
+We now have tools for randomly testing Vampire over its many options and thereby finding crashes.
 
 To do this, you need the following points:
 1. Build Vampire in a debug configuration. Release works too, but you typically want to trap assertion violations here.
