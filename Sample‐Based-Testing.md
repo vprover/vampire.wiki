@@ -6,6 +6,7 @@ To do this, you need the following points:
 1. Sample random strategies using a sampler file with e.g. `--sample_strategy samplerFOL.txt`. We have some prebuilt sampler files in `samplers/`.
 
 A suitable pattern for finding problems is `viola\|SIG\|error`.
+(`error` for USER_ERRORs, but careful, gives some false positives on SMTLIB.)
 
 # Hot Tips from Martin
 
