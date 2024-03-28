@@ -5,7 +5,7 @@ To do this, you need the following points:
 1. Run Vampire over an appropriate set of problems that you care about, such as the FOF fragment of TPTP. You may find tools such as [GNU Parallel](https://www.gnu.org/software/parallel/) useful here.
 1. Sample random strategies using a sampler file with e.g. `--sample_strategy samplerFOL.txt`. We have some prebuilt sampler files in `samplers/`. (`samplerSMT.txt` is for theory reasoning, best run on SMT problems, `samplerIND.txt` covers most of the induction machinery.)
 
-A suitable pattern for finding problems is `viola\|SIG\|error`.
+A suitable pattern for finding problems is `viola|SIG|error`.
 (`error` for USER_ERRORs, but careful, gives some false positives on SMTLIB.)
 
 # Hot Tips from Martin
