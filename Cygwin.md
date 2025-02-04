@@ -26,7 +26,7 @@ I just succeeded in installing Vampire (without Z3) on Windows and thought docum
   - Accept the suggested minimal base packages.
   - Click Next as many times as necessary.
   - In the last dialog, I chose to install the proposed icons (Desktop and Start Menu). Click Finish.
-- Run again the setup program, this time, select the (latest versions of) the following three packages: cmake, gcc-c++, make.
+- Run again the setup program, this time, select the (latest versions of) the following three packages: cmake, gcc-g++, make.
 - Those three packages depend on others, which will automatically be installed as well.
 - After the installs, the root install directory weighs around 823 MB.
 
