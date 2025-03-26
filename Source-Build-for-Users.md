@@ -1,3 +1,12 @@
+# Dependencies
+Vampire has no external dependencies, but since early 2025 it includes a few separately-developed components as [Git submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules). These are:
+- [CaDiCaL](https://github.com/arminbiere/cadical), a SAT solver.
+- [VIRAS](https://github.com/joe-hauns/viras/), a quantifier-elimination method.
+- [Z3](https://github.com/Z3Prover/z3), an SMT solver.
+
+CaDiCaL and VIRAS are integral to Vampire, but Z3 is optional - see "Adding Z3" below.
+
+# Build
 Vampire is built with the help of [CMake](https://cmake.org).
 CMake does not run any build commands directly: instead, it can generate a number of different [output formats](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html), such as UNIX Makefiles.
 If you are completely new to CMake, there is a [tutorial](https://cmake.org/cmake/help/latest/guide/user-interaction/index.html) for end-users.
