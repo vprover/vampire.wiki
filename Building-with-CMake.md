@@ -13,7 +13,6 @@ Notable options are:
   lead to a mixed binary.
   You can check the output of the linking which libraries were not linked in.
   Please be also aware that Mac OS X does not support completely statically linked libraries (see also Apple's [Technical Q&A](https://developer.apple.com/library/archive/qa/qa1118/_index.html)).
-* "Inter-Procedural Optimisation": `-DIPO=ON`. This enables potentially-expensive linker options (depending on your system) which may produce a small performance improvement. Probably only useful for competitions.
 * Unit test coverage information: `-DCOVERAGE=ON`.
 
 # Z3
@@ -34,10 +33,6 @@ If you do want to do this, do it _carefully_, make sure you know [how submodules
 Please refer to Z3's [CMake documentation](https://github.com/Z3Prover/z3/blob/master/README-CMake.md). Notable options are:
 * `-DZ3_BUILD_LIBZ3_SHARED=0`: static library
 * `-DCMAKE_INSTALL_PREFIX=/opt/z3-devel`: installation path
-
-# Building for competitions
-TODO how do we build for competitions?
-E.g. details of build configuration, linking, Spider?
 
 # CMake tips'n'tricks
 * Verbose compilation for UNIX Makefiles: if you would like to disable the progress reports and see the commands that are run, call `make VERBOSE=1`.
