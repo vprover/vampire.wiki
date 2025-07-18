@@ -107,7 +107,7 @@ main :-
 Now we can do something like
 
 ```shell-session
-$ vampire /media/michael/data/TPTP-v9.0.0/Problems/PUZ/PUZ001+1.p -p tptp --output_axiom_names on | swipl transform.prolog
+$ vampire Problems/PUZ/PUZ001+1.p -p tptp --output_axiom_names on | swipl transform.prolog
 f97 by avatar_sat_refutation [f66,f71,f83,f96]
 f96 by avatar_contradiction_clause [f95]
 f95 by subsumption_resolution [f94,f42]
