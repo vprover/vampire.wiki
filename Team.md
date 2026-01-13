@@ -11,7 +11,7 @@ Please feel free to add or edit yourself here.
 - [Jakob Rath](http://forsyte.at/people/rath/) joined the Vampire team in 2019. He is currently a PhD student at TU Wien, and is supervised by Laura.
 - [Petra Hozzová](http://forsyte.at/people/hozzova/) joined the Vampire team in 2019. She is currently a PhD student at TU Wien, working on inductive reasoning in Vampire. She is supervised by Laura and co-supervised by Andrei.
 - [Márton Hajdu](http://forsyte.at/people/hajdu/) joined the Vampire team in 2020. He is currently a PhD student at TU Wien supervised by Laura, working on inductive reasoning in Vampire.
-- [Michael Rawson](http://rawsons.uk/michael/) joined the team in Manchester from 2017. He is interested in machine learning applied to automated reasoning, but can be distracted by many other topics. From 2021 he has a postdoctoral position with Laura's group in Vienna.
+- [Michael Rawson](http://rawsons.uk/michael/) joined the team in Manchester from 2017, spent some time in Vienna and is now at the University of Southampton, UK.
 
 # Past
 
