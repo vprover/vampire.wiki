@@ -1,6 +1,6 @@
 # Praise for Vampire
 
-If you use Vampire in your software and want to credit us, that's great! In an academic context you can cite either [*First-Order Theorem Proving and Vampire*](https://doi.org/10.1007/978-3-642-39799-8_1) or [*The Vampire Diary*](https://doi.org/10.1007/978-3-031-98682-6_4). On the web please link to GitHub, and if you like feel free use our logos ([square](https://vprover.github.io/img/vampire_logo.svg), [full](https://vprover.github.io/img/vampire_full_logo.svg)).
+If you use Vampire in your software and want to credit us, that's great! In an academic context you can cite either [*First-Order Theorem Proving and Vampire*](https://doi.org/10.1007/978-3-642-39799-8_1) or [*The Vampire Diary*](https://doi.org/10.1007/978-3-031-98682-6_4) (or both!). On the web please link to GitHub, and, if you like, use our logos ([square](https://vprover.github.io/img/vampire_logo.svg), [full](https://vprover.github.io/img/vampire_full_logo.svg)).
 
 Below are some testimonials, approximately by date.
 
