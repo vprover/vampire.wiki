@@ -4,6 +4,12 @@ If you use Vampire in your software and want to credit us, that's great! In an a
 
 Below are some testimonials, approximately by date.
 
+## Iltis: Learning Formal Foundations of Computer Science Online
+
+[Iltis](https://iltis.rub.de/) is an interactive, web-based system for learning the formal foundations of computer science, including first-order logic. For modelling and equivalence-transformation exercises in first-order logic (example exercise: [modelling using first-order logic](https://iltis.rub.de/Logic-for-CS/#10/01-Exercises/00-FOLModelling/11-FOCreateFormulaMillisoft)), Iltis uses Vampire to check whether formulas submitted by students are correct.
+
+Vampire has been able to determine correctness very quickly for every formula Iltis has encountered so far (approximately 126,000 submissions). Moreover, for more than 97% of the incorrect submissions, Vampire can construct a counterexample that illustrates how the submitted formula differs from the property it is intended to model. Further details can be found in this [arXiv paper](https://arxiv.org/abs/2602.19673).
+
 ## Equational Theories
 
 Vampire [can prove](https://arxiv.org/abs/2508.15856) all (true) implications of the [Equational Theories Project](https://teorth.github.io/equational_theories/) and refute "the vast majority" of those which do not hold.
