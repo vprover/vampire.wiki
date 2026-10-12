@@ -140,4 +140,4 @@ then you can do e.g. `vampire -p tptp Problems/GRP/GRP001-2.p | swipl latex.prol
 
 <img width="902" height="609" alt="image" src="https://github.com/user-attachments/assets/376132bc-83a1-431f-a14b-cd15fa35e25f" />
 
-...but, of course, the exact format and presentation of infix operators is up to you!
+...but, of course, the exact format of the proof and the presentation of your mathematical operators is up to you!
