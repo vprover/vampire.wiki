@@ -1,6 +1,6 @@
 A frequently-requested feature for Vampire is LaTeX output. This is nice - it means that people are using the proofs!
 
-However, we can't sensible have such a feature as everyone has different requirements for their TeX. Instead, here's a simple example that you (or your favourite assistant if you are not familiar with Prolog) can adapt to your needs.
+However, we can't sensibly have such a feature as everyone has different requirements for their TeX. Instead, here's a simple example that you (or your favourite assistant if you are not familiar with Prolog) can adapt to your needs.
 
 We will transform Vampire's output using Prolog. Put the operators from [Transforming Vampire proofs with Prolog](https://github.com/vprover/vampire/wiki/Transforming-Vampire-proofs-with-Prolog) in `tptp.pl` and the following in `latex.pl`:
 
