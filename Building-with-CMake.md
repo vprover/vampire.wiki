@@ -8,7 +8,7 @@ For example, `cmake -DEXAMPLE=value ..`, or you can use a GUI tool if you prefer
 Notable options are:
 * Debug build: `-DCMAKE_BUILD_TYPE=Debug`
 * Target directory: `-DCMAKE_INSTALL_PREFIX=/opt/vampire-devel` - helpful when compiling z3 to avoid collisions with other installed versions.
-* Static compilation: `-DBUILD_SHARED_LIBS=0`
+* Static compilation: `-DSTATIC=ON`
   This option only prefers static libraries over shared libraries which can
   lead to a mixed binary.
   You can check the output of the linking which libraries were not linked in.
